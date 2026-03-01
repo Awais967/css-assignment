@@ -1,0 +1,51 @@
+body{
+    background:#222;
+    color:white;
+    text-align:center;
+    font-family:Arial;
+}
+
+.board{
+    width:600px;
+    height:600px;
+    margin:20px auto;
+    display:grid;
+    grid-template-columns: repeat(15, 1fr);
+    grid-template-rows: repeat(15, 1fr);
+    border:5px solid white;
+}
+
+.cell{
+    border:1px solid #999;
+}
+
+.red-home{ background:#ff4d4d; }
+.green-home{ background:#4dff4d; }
+.yellow-home{ background:#ffff66; }
+.blue-home{ background:#4da6ff; }
+
+.path{ background:white; }
+
+.center{
+    background:conic-gradient(red 0 90deg, green 90deg 180deg, yellow 180deg 270deg, blue 270deg 360deg);
+}
+
+.token{
+    width:70%;
+    height:70%;
+    border-radius:50%;
+    margin:auto;
+}
+
+.red{ background:red; }
+.green{ background:green; }
+.yellow{ background:gold; }
+.blue{ background:blue; }
+
+button{
+    padding:10px 20px;
+    font-size:18px;
+    border-radius:8px;
+    border:none;
+    cursor:pointer;
+}
